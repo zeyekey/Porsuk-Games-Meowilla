@@ -9,7 +9,7 @@ Oyunun reklam, satın alma ve Firebase içeren sürümüne göre hazırlandı. F
 | Uygulama zorunlu veri türlerini topluyor veya paylaşıyor mu? | **Evet** |
 | Bütün veriler aktarımda şifreleniyor mu? | **Evet** |
 | Hesap oluşturma yöntemi | Uygulamada hesap oluşturulamaz |
-| Kullanıcı veri silme talep edebilir mi? | **Şimdilik Hayır.** Oyun, analiz kaydını bulmaya yarayan kimliği henüz oyuncuya göstermiyor. Bu eklenince Evet yapılabilir |
+| Kullanıcı veri silme talep edebilir mi? | **Evet**, iki koşulla: yüklenen sürümde Ayarlar → Gizlilik'te oyuncu kodu görünüyor ve gelen talepleri aşağıdaki adımlarla biri siliyor. Biri eksikse Hayır seç |
 
 ## Veri türleri
 
@@ -22,7 +22,7 @@ Oyunun reklam, satın alma ve Firebase içeren sürümüne göre hazırlandı. F
 | Finansal bilgiler → Satın alma geçmişi | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP, Firebase |
 | Uygulama etkinliği → Uygulama etkileşimleri | Evet | Evet | Zorunlu | Analiz, Reklamcılık, Sahtekârlığı önleme | Reklam etkileşimi (AppLovin), ekran gezintisi (Firebase) |
 | Uygulama etkinliği → Diğer işlemler | Evet | Hayır | **İsteğe bağlı** | Analiz | Bölüm sonuçları, izinle (Firebase) |
-| Uygulama bilgileri → Kilitlenme günlükleri | Evet | Hayır | Zorunlu | Analiz | Crashlytics, Unity IAP |
+| Uygulama bilgileri → Kilitlenme günlükleri | Evet | Hayır | Zorunlu | Analiz | Unity IAP (her zaman), Crashlytics (izinle) |
 | Uygulama bilgileri → Teşhis | Evet | Evet | Zorunlu | Uygulama işlevi, Analiz, Reklamcılık | Unity IAP, Firebase, AppLovin |
 | Uygulama bilgileri → Diğer performans verileri | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP |
 | Cihaz veya diğer kimlikler | Evet | Evet | Zorunlu | Uygulama işlevi, Analiz, Reklamcılık, Sahtekârlığı önleme | Reklam kimliği ve kurulum kimlikleri (hepsi) |
@@ -32,6 +32,16 @@ Hiçbirinde "geçici olarak işleniyor" seçme.
 **Toplanmıyor:** ad, e-posta, adres, telefon, kesin konum, ödeme bilgileri (kart), sağlık, mesajlar, fotoğraf ve video, ses, dosyalar, takvim, kişiler, web geçmişi.
 
 Oyuncunun kendi isteğiyle destek için gönderdiği e-posta uygulama dışından gelir. Oyuna mesaj formu eklenirse e-posta ve mesaj türleri de beyan edilmeli.
+
+## Silme talebi gelince
+
+1. Talepteki oyuncu kodunu al. Bu, Firebase uygulama örneği kimliğidir.
+2. Google Analytics'teki kullanıcı etkinliği raporunda bu kimliği bul ve kullanıcıyı sil. Aynı işlem User Deletion API ile de yapılabilir. [Google](https://support.google.com/analytics/answer/9019185?hl=en)
+3. BigQuery bağlıysa bu kimliğe ait satırları orada ayrıca sil (`user_pseudo_id` alanı).
+4. Satın alma verisi istenirse Unity'nin IAP destek formundan silme iste. Unity bu talebi oyuncudan değil geliştiriciden kabul eder. [Unity](https://docs.unity.com/en-us/iap/privacy-and-consent/overview)
+5. 30 gün içinde oyuncuya sonucu yaz.
+
+Yayından önce bir test cihazının koduyla bu adımları bir kez dene.
 
 ## Dayanak ve kesinlik
 
