@@ -10,13 +10,13 @@ Kaynaklar 22 Aralık 2026'da okundu. Console ekranlarının yeri değişmiş ola
 
 ## 2. Politika sayfası
 
-1. `docs` klasöründeki köşeli parantezli yerleri doldur.
-2. Depoda Settings → Pages: "Deploy from a branch", ana dal, `/docs`.
+1. [Meowilla deposundaki](https://github.com/zeyekey/Meowilla) sayfalarda e-posta, yasal ad ve adresi doldur.
+2. O depoda GitHub Pages'i aç.
 3. Açılan politika adresini üç yere gir: Play Console, AppLovin/AdMob rıza formu ve oyundaki `SdkSettings` (`privacyPolicyUrl`). Veri talebi sayfasını da `dataExportRequestUrl` ve `dataErasureRequestUrl` alanlarına gir.
 
 Play, politikanın herkese açık, giriş istemeyen, ülkeye göre kapatılmayan bir web sayfası olmasını ister; PDF kabul etmez. Bağlantı oyunun içinde de bulunmalı. [Google](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en)
 
-**Reklam için `app-ads.txt`:** bu dosya web sitesinin kökünde durmalı (`site.com/app-ads.txt`). GitHub Pages'in proje adresi (`…github.io/Porsuk-Games-Meowilla/`) kök sayılmaz; kendi alan adın gerekir ya da `zeyekey.github.io` adında ayrı bir depo. [Google](https://support.google.com/admob/answer/9363762?hl=en)
+**Reklam için `app-ads.txt`:** bu dosya web sitesinin kökünde durmalı (`site.com/app-ads.txt`). GitHub Pages'in proje adresi (`…github.io/Meowilla/`) kök sayılmaz; kendi alan adın gerekir ya da `zeyekey.github.io` adında ayrı bir depo. [Google](https://support.google.com/admob/answer/9363762?hl=en)
 
 ## 3. Uygulamayı oluştur
 

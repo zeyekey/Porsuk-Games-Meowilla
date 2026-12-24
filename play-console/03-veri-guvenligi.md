@@ -19,9 +19,9 @@ Oyunun reklam, satın alma ve Firebase içeren sürümüne göre hazırlandı. F
 | --- | --- | --- | --- | --- | --- |
 | Konum → Yaklaşık konum | Evet | Evet | Zorunlu | Uygulama işlevi, Analiz, Reklamcılık, Sahtekârlığı önleme | IP adresi: AppLovin, Unity IAP, Firebase |
 | Kişisel bilgiler → Kullanıcı kimlikleri | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP |
-| Finansal bilgiler → Satın alma geçmişi | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP, Firebase |
-| Uygulama etkinliği → Uygulama etkileşimleri | Evet | Evet | Zorunlu | Analiz, Reklamcılık, Sahtekârlığı önleme | Reklam etkileşimi (AppLovin), ekran gezintisi (Firebase) |
-| Uygulama etkinliği → Diğer işlemler | Evet | Hayır | **İsteğe bağlı** | Analiz | Bölüm sonuçları, izinle (Firebase) |
+| Finansal bilgiler → Satın alma geçmişi | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP; satın alma adımları ve harcama aralığı, izinle (Firebase) |
+| Uygulama etkinliği → Uygulama etkileşimleri | Evet | Evet | Zorunlu | Analiz, Reklamcılık, Sahtekârlığı önleme | Reklam etkileşimi (AppLovin); ekran gezintisi, reklam ağı ve reklam geliri, izinle (Firebase) |
+| Uygulama etkinliği → Diğer işlemler | Evet | Hayır | **İsteğe bağlı** | Analiz | Bölüm sonuçları, kurulumdan beri geçen gün, izinle (Firebase) |
 | Uygulama bilgileri → Kilitlenme günlükleri | Evet | Hayır | Zorunlu | Analiz | Unity IAP (her zaman), Crashlytics (izinle) |
 | Uygulama bilgileri → Teşhis | Evet | Evet | Zorunlu | Uygulama işlevi, Analiz, Reklamcılık | Unity IAP, Firebase, AppLovin |
 | Uygulama bilgileri → Diğer performans verileri | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP |
