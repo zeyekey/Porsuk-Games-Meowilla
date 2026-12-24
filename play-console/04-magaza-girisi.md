@@ -198,14 +198,14 @@ Bunlar oyundaki beş dildir. İspanyolca, Portekizce ve Almanca metinleri yayın
 
 ## Görseller
 
-| Görsel | Gerekli | Durum |
+İngilizce set hazır, Zeye'nin onayını bekliyor. Dosyalar Claude projesinin `magaza-en` klasöründe.
+
+| Görsel | Play'in istediği | Dosya |
 | --- | --- | --- |
-| Simge | 512 × 512 PNG, en fazla 1 MB | Hazır: `Assets/Art/AppIcon/app_icon_512.png` |
-| Öne çıkan görsel | 1024 × 500, saydamlık yok | Hazır, yeni adla: `Docs/store/feature_graphic_google_play.png` |
-| Telefon ekran görüntüleri | 2-8 adet, 9:16 | **Yeniden çekilmeli.** `Docs/store/screenshots` içindeki altı görüntü eski oyun ekranını gösteriyor |
-| Tablet ekran görüntüleri | en az 4, kısa kenar en az 1080 px | Yok |
-| Tanıtım videosu | İsteğe bağlı YouTube bağlantısı | Yok. Eldeki 24 saniyelik video sessiz ve 6 Aralık'taki eski ekranı gösteriyor |
+| Simge | 512 × 512 PNG, en fazla 1 MB | `icon_512.png` |
+| Öne çıkan görsel | 1024 × 500, saydamlık yok | `feature_graphic_1024x500.png` |
+| Telefon ekran görüntüleri | 2-8 adet, 9:16 | `01_match_cats.png` … `08_seasons.png` (8 adet, 1080 × 1920) |
+| Tablet ekran görüntüleri | en az 4, kenarlar 1080-7680 px | Aynı 8 dosya ölçüye uyuyor |
+| Tanıtım videosu | İsteğe bağlı YouTube bağlantısı | Yok |
 
-Dosyalar özel `catblocksjam` deposunda.
-
-Önerilen telefon görüntüleri: kutuya dolan kediler, çok girişli bir bölüm, yumaklı bölüm, anahtarlı kutu, harita, yuva.
+Diğer dillerde ayrı görsel eklenmezse Play varsayılan dildeki İngilizce görselleri gösterir.
