@@ -1,6 +1,6 @@
 # Veri güvenliği formu
 
-Oyunun reklam, satın alma, Firebase ve **isteğe bağlı Google/Apple girişi** içeren sürümüne göre hazırlandı. Giriş 24 Aralık 2026'da henüz yazılıyordu; e-posta, ad ve bulut kaydı satırları kod bitince doğrulanmalı. Girişsiz bir sürüm yayımlanırsa bu satırlar ve hesap yanıtları geri alınmalı. Form, dağıtımdaki bütün sürümleri kapsar; bu SDK'lardan biri çıkarsa ya da yeni reklam ağı eklenirse güncellenmeli.
+Oyunun reklam, satın alma, Firebase ve **isteğe bağlı Google/Apple girişi** içeren sürümüne göre hazırlandı. Giriş verileri 24 Aralık 2026'da koda göre doğrulandı, telefonda henüz denenmedi. Girişsiz bir sürüm yayımlanırsa bu satırlar ve hesap yanıtları geri alınmalı. Form, dağıtımdaki bütün sürümleri kapsar; bu SDK'lardan biri çıkarsa ya da yeni reklam ağı eklenirse güncellenmeli.
 
 ## Genel sorular
 
@@ -21,6 +21,7 @@ Oyunun reklam, satın alma, Firebase ve **isteğe bağlı Google/Apple girişi**
 | Konum → Yaklaşık konum | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | IP adresi: AppLovin, Unity IAP, Firebase |
 | Kişisel bilgiler → Ad | Evet | Hayır | **İsteğe bağlı** | Uygulama işlevselliği, Hesap yönetimi | Google/Apple girişi |
 | Kişisel bilgiler → E-posta adresi | Evet | Hayır | **İsteğe bağlı** | Uygulama işlevselliği, Hesap yönetimi | Google/Apple girişi |
+| Kişisel bilgiler → Diğer bilgiler | Evet | Hayır | **İsteğe bağlı** | Hesap yönetimi | Google profil resminin adresi (Firebase Auth saklar) |
 | Kişisel bilgiler → Kullanıcı kimlikleri | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz, Hesap yönetimi | Unity IAP, giriş kimliği |
 | Finansal bilgiler → İşlem geçmişi | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP; satın alma adımları ve harcama aralığı, izinle (Firebase) |
 | Uygulama etkinliği → Uygulama işlemleri | Evet | Evet | Zorunlu | Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | Reklam etkileşimi (AppLovin); ekran gezintisi, reklam ağı ve reklam geliri, izinle (Firebase) |
@@ -42,7 +43,8 @@ Oyuncunun kendi isteğiyle destek için gönderdiği e-posta uygulama dışında
 2. Google Analytics'teki kullanıcı etkinliği raporunda bu kimliği bul ve kullanıcıyı sil. Aynı işlem User Deletion API ile de yapılabilir. [Google](https://support.google.com/analytics/answer/9019185?hl=en)
 3. BigQuery bağlıysa bu kimliğe ait satırları orada ayrıca sil (`user_pseudo_id` alanı).
 4. Satın alma verisi istenirse Unity'nin IAP destek formundan silme iste. Unity bu talebi oyuncudan değil geliştiriciden kabul eder. [Unity](https://docs.unity.com/en-us/iap/privacy-and-consent/overview)
-5. 30 gün içinde oyuncuya sonucu yaz.
+5. Oyuncu hesabını web'den sildirmek isterse Firebase konsolunda Authentication'da hesabı e-postasıyla bul, önce Realtime Database'deki kaydını, sonra hesabı sil. Oyun içindeki "Hesabı sil" bunu kendisi yapar.
+6. 30 gün içinde oyuncuya sonucu yaz.
 
 Yayından önce bir test cihazının koduyla bu adımları bir kez dene.
 
