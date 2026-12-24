@@ -6,14 +6,14 @@ Console'da: İzleme ve iyileştirme → Politika ve programlar → Uygulama içe
 | --- | --- |
 | Gizlilik politikası | Yayımlanan `privacy` sayfasının adresi ([Meowilla deposu](https://github.com/zeyekey/Meowilla)) |
 | Reklamlar | **Evet, reklam içeriyor** (ödüllü ve geçiş reklamı) |
-| Uygulama erişimi | **Bütün işlevler özel erişim olmadan kullanılabilir.** Hesap ve giriş yok |
+| Uygulama erişimi | **Bütün işlevler özel erişim olmadan kullanılabilir.** Giriş isteğe bağlı, misafir olarak her şey oynanabilir |
 | Hedef kitle | **13-15, 16-17, 18 ve üzeri.** 13 yaş altı gruplarını seçme |
 | Reklam kimliği | **Evet.** Amaçlar: Reklamcılık veya pazarlama, Analiz, Sahtekârlığı önleme |
 | Haber uygulaması | Hayır |
 | Devlet uygulaması | Hayır |
 | Finansal özellikler | Finansal özellik sunmuyor |
 | Sağlık | Sağlık özelliği sunmuyor |
-| Hesap silme adresi | Hesap oluşturulamıyor, istenmez |
+| Hesap silme adresi | `https://zeyekey.github.io/Meowilla/data-request/#delete` (sayfa yayına alınınca) |
 
 ## Hedef kitle uyarısı
 

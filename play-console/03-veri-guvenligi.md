@@ -1,6 +1,6 @@
 # Veri güvenliği formu
 
-Oyunun reklam, satın alma ve Firebase içeren sürümüne göre hazırlandı. Form, dağıtımdaki bütün sürümleri kapsar; bu SDK'lardan biri çıkarsa ya da yeni reklam ağı eklenirse güncellenmeli.
+Oyunun reklam, satın alma, Firebase ve **isteğe bağlı Google/Apple girişi** içeren sürümüne göre hazırlandı. Giriş 24 Aralık 2026'da henüz yazılıyordu; e-posta, ad ve bulut kaydı satırları kod bitince doğrulanmalı. Girişsiz bir sürüm yayımlanırsa bu satırlar ve hesap yanıtları geri alınmalı. Form, dağıtımdaki bütün sürümleri kapsar; bu SDK'lardan biri çıkarsa ya da yeni reklam ağı eklenirse güncellenmeli.
 
 ## Genel sorular
 
@@ -8,7 +8,8 @@ Oyunun reklam, satın alma ve Firebase içeren sürümüne göre hazırlandı. F
 | --- | --- |
 | Uygulama zorunlu veri türlerini topluyor veya paylaşıyor mu? | **Evet** |
 | Bütün veriler aktarımda şifreleniyor mu? | **Evet** |
-| Hesap oluşturma yöntemi | Uygulamada hesap oluşturulamaz |
+| Hesap oluşturma yöntemi | **OAuth** |
+| Hesap silme adresi | `https://zeyekey.github.io/Meowilla/data-request/#delete` (sayfa yayına alınınca) |
 | Kullanıcı veri silme talep edebilir mi? | **Evet**, iki koşulla: yüklenen sürümde Ayarlar → Gizlilik'te oyuncu kodu görünüyor ve gelen talepleri aşağıdaki adımlarla biri siliyor. Biri eksikse Hayır seç |
 
 ## Veri türleri
@@ -18,10 +19,12 @@ Oyunun reklam, satın alma ve Firebase içeren sürümüne göre hazırlandı. F
 | Veri türü | Toplanıyor | Paylaşılıyor | Zorunlu mu | Amaçlar | Kaynağı |
 | --- | --- | --- | --- | --- | --- |
 | Konum → Yaklaşık konum | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | IP adresi: AppLovin, Unity IAP, Firebase |
-| Kişisel bilgiler → Kullanıcı kimlikleri | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP |
+| Kişisel bilgiler → Ad | Evet | Hayır | **İsteğe bağlı** | Uygulama işlevselliği, Hesap yönetimi | Google/Apple girişi |
+| Kişisel bilgiler → E-posta adresi | Evet | Hayır | **İsteğe bağlı** | Uygulama işlevselliği, Hesap yönetimi | Google/Apple girişi |
+| Kişisel bilgiler → Kullanıcı kimlikleri | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz, Hesap yönetimi | Unity IAP, giriş kimliği |
 | Finansal bilgiler → İşlem geçmişi | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP; satın alma adımları ve harcama aralığı, izinle (Firebase) |
 | Uygulama etkinliği → Uygulama işlemleri | Evet | Evet | Zorunlu | Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | Reklam etkileşimi (AppLovin); ekran gezintisi, reklam ağı ve reklam geliri, izinle (Firebase) |
-| Uygulama etkinliği → Diğer işlemler | Evet | Hayır | **İsteğe bağlı** | Analiz | Bölüm sonuçları, kurulumdan beri geçen gün, izinle (Firebase) |
+| Uygulama etkinliği → Diğer işlemler | Evet | Hayır | **İsteğe bağlı** | Uygulama işlevselliği, Analiz | Bulut kaydı (girişle); bölüm sonuçları ve hareketleri, kurulumdan beri geçen gün, izinle (Firebase) |
 | Uygulama bilgileri → Kilitlenme günlükleri | Evet | Hayır | Zorunlu | Analiz | Unity IAP (her zaman), Crashlytics (izinle) |
 | Uygulama bilgileri → Teşhisler | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama | Unity IAP, Firebase, AppLovin |
 | Uygulama bilgileri → Uygulama performansıyla ilgili diğer veriler | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP |
@@ -29,7 +32,7 @@ Oyunun reklam, satın alma ve Firebase içeren sürümüne göre hazırlandı. F
 
 Hiçbirinde "geçici olarak işleniyor" seçme.
 
-**Toplanmıyor:** ad, e-posta, adres, telefon, kesin konum, ödeme bilgileri (kart), sağlık, mesajlar, fotoğraf ve video, ses, dosyalar, takvim, kişiler, web geçmişi.
+**Toplanmıyor:** adres, telefon, kesin konum, ödeme bilgileri (kart), sağlık, mesajlar, fotoğraf ve video, ses, dosyalar, takvim, kişiler, web geçmişi.
 
 Oyuncunun kendi isteğiyle destek için gönderdiği e-posta uygulama dışından gelir. Oyuna mesaj formu eklenirse e-posta ve mesaj türleri de beyan edilmeli.
 
