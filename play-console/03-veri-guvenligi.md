@@ -17,15 +17,15 @@ Oyunun reklam, satın alma ve Firebase içeren sürümüne göre hazırlandı. F
 
 | Veri türü | Toplanıyor | Paylaşılıyor | Zorunlu mu | Amaçlar | Kaynağı |
 | --- | --- | --- | --- | --- | --- |
-| Konum → Yaklaşık konum | Evet | Evet | Zorunlu | Uygulama işlevi, Analiz, Reklamcılık, Sahtekârlığı önleme | IP adresi: AppLovin, Unity IAP, Firebase |
-| Kişisel bilgiler → Kullanıcı kimlikleri | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP |
-| Finansal bilgiler → Satın alma geçmişi | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP; satın alma adımları ve harcama aralığı, izinle (Firebase) |
-| Uygulama etkinliği → Uygulama etkileşimleri | Evet | Evet | Zorunlu | Analiz, Reklamcılık, Sahtekârlığı önleme | Reklam etkileşimi (AppLovin); ekran gezintisi, reklam ağı ve reklam geliri, izinle (Firebase) |
+| Konum → Yaklaşık konum | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | IP adresi: AppLovin, Unity IAP, Firebase |
+| Kişisel bilgiler → Kullanıcı kimlikleri | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP |
+| Finansal bilgiler → İşlem geçmişi | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP; satın alma adımları ve harcama aralığı, izinle (Firebase) |
+| Uygulama etkinliği → Uygulama işlemleri | Evet | Evet | Zorunlu | Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | Reklam etkileşimi (AppLovin); ekran gezintisi, reklam ağı ve reklam geliri, izinle (Firebase) |
 | Uygulama etkinliği → Diğer işlemler | Evet | Hayır | **İsteğe bağlı** | Analiz | Bölüm sonuçları, kurulumdan beri geçen gün, izinle (Firebase) |
 | Uygulama bilgileri → Kilitlenme günlükleri | Evet | Hayır | Zorunlu | Analiz | Unity IAP (her zaman), Crashlytics (izinle) |
-| Uygulama bilgileri → Teşhis | Evet | Evet | Zorunlu | Uygulama işlevi, Analiz, Reklamcılık | Unity IAP, Firebase, AppLovin |
-| Uygulama bilgileri → Diğer performans verileri | Evet | Hayır | Zorunlu | Uygulama işlevi, Analiz | Unity IAP |
-| Cihaz veya diğer kimlikler | Evet | Evet | Zorunlu | Uygulama işlevi, Analiz, Reklamcılık, Sahtekârlığı önleme | Reklam kimliği ve kurulum kimlikleri (hepsi) |
+| Uygulama bilgileri → Teşhisler | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama | Unity IAP, Firebase, AppLovin |
+| Uygulama bilgileri → Uygulama performansıyla ilgili diğer veriler | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP |
+| Cihaz veya diğer kimlikler | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | Reklam kimliği ve kurulum kimlikleri (hepsi) |
 
 Hiçbirinde "geçici olarak işleniyor" seçme.
 
