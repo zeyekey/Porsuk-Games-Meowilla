@@ -24,7 +24,7 @@ Play, politikanın herkese açık, giriş istemeyen, ülkeye göre kapatılmayan
 | --- | --- |
 | Uygulama adı | [Mağaza girişi](04-magaza-girisi.md) sayfasındaki ad |
 | Paket adı | `com.porsukgames.meowilla` (sonradan değiştirilemez) |
-| Varsayılan dil | Türkçe (tr-TR) |
+| Varsayılan dil | İngilizce (en-US); diğer diller mağaza girişinden eklenir |
 | Uygulama / oyun | Oyun |
 | Ücretsiz / ücretli | Ücretsiz |
 | İletişim e-postası | [E-POSTA] |
