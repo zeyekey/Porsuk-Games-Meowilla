@@ -39,7 +39,7 @@ Use the stars and gold you earn to furnish the cats' home and choose the decorat
 
 The game contains ads and optional in-app purchases.
 
-Support: [E-POSTA]
+Support: porsukgamesofficial@gmail.com
 ```
 
 ## Türkçe (tr-TR)
@@ -77,7 +77,7 @@ Kazandığın yıldız ve altınla kedilerin yuvasını döşe ve dekorları ken
 
 Oyunda reklam ve isteğe bağlı uygulama içi satın alma vardır.
 
-Destek: [E-POSTA]
+Destek: porsukgamesofficial@gmail.com
 ```
 
 ## Español (es-419 ve es-ES)
@@ -115,7 +115,7 @@ Usa las estrellas y el oro que ganas para amueblar la casa de los gatos y elige 
 
 El juego contiene anuncios y compras opcionales dentro de la aplicación.
 
-Ayuda: [E-POSTA]
+Ayuda: porsukgamesofficial@gmail.com
 ```
 
 ## Português (pt-BR)
@@ -153,7 +153,7 @@ Use as estrelas e o ouro que ganhar para mobiliar a casa dos gatos e escolha a d
 
 O jogo contém anúncios e compras opcionais no aplicativo.
 
-Suporte: [E-POSTA]
+Suporte: porsukgamesofficial@gmail.com
 ```
 
 ## Deutsch (de-DE)
@@ -191,7 +191,7 @@ Mit verdienten Sternen und Gold richtest du das Zuhause der Katzen ein und suchs
 
 Das Spiel enthält Werbung und freiwillige In-App-Käufe.
 
-Hilfe: [E-POSTA]
+Hilfe: porsukgamesofficial@gmail.com
 ```
 
 Bunlar oyundaki beş dildir. İspanyolca, Portekizce ve Almanca metinleri yayından önce ana dili bu olan biri okursa iyi olur.

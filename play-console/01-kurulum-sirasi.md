@@ -27,7 +27,7 @@ Play, politikanın herkese açık, giriş istemeyen, ülkeye göre kapatılmayan
 | Varsayılan dil | İngilizce (en-US); diğer diller mağaza girişinden eklenir |
 | Uygulama / oyun | Oyun |
 | Ücretsiz / ücretli | Ücretsiz |
-| İletişim e-postası | [E-POSTA] |
+| İletişim e-postası | porsukgamesofficial@gmail.com |
 
 ## 4. İlk sürüm
 

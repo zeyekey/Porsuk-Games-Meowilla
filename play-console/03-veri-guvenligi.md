@@ -9,7 +9,7 @@ Oyunun reklam, satın alma, Firebase ve **isteğe bağlı Google/Apple girişi**
 | Uygulama zorunlu veri türlerini topluyor veya paylaşıyor mu? | **Evet** |
 | Bütün veriler aktarımda şifreleniyor mu? | **Evet** |
 | Hesap oluşturma yöntemi | **OAuth** |
-| Hesap silme adresi | `https://zeyekey.github.io/Meowilla/data-request/#delete` (sayfa yayına alınınca) |
+| Hesap silme adresi | `https://zeyekey.github.io/Meowilla/data-request/#delete` |
 | Kullanıcı veri silme talep edebilir mi? | **Evet**, iki koşulla: yüklenen sürümde Ayarlar → Gizlilik'te oyuncu kodu görünüyor ve gelen talepleri aşağıdaki adımlarla biri siliyor. Biri eksikse Hayır seç |
 
 ## Veri türleri
