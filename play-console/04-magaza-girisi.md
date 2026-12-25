@@ -198,7 +198,7 @@ Bunlar oyundaki beş dildir. İspanyolca, Portekizce ve Almanca metinleri yayın
 
 ## Görseller
 
-İngilizce set hazır, Zeye'nin onayını bekliyor. Dosyalar Claude projesinin `magaza-en` klasöründe.
+İngilizce set hazır, Zeye'nin onayını bekliyor. Dosyalar Claude projesinin `magaza-en-v2` klasöründe.
 
 | Görsel | Play'in istediği | Dosya |
 | --- | --- | --- |
