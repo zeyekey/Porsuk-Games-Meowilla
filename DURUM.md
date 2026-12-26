@@ -11,7 +11,7 @@ Bu dosya yalnız Play Console hazırlığını anlatır. Oyun kodunun durumu oyu
 - Yayındaki gizlilik politikası AdMob'a göre güncellendi.
 
 ## Şu anki aşama
-- Yanıtlar, mağaza metinleri ve İngilizce görseller hazır. Mağaza ayarları ve mağaza girişi Console'a kaydedildi, uygulama içeriğindeki 11 beyan tamamlandı, yükleme anahtarı oluşturuldu. Uygulama kaydı ve paket adı teyit bekliyor.
+- Yanıtlar, mağaza metinleri ve İngilizce görseller hazır. Mağaza ayarları ve mağaza girişi Console'a kaydedildi, uygulama içeriğindeki 11 beyan tamamlandı, yükleme anahtarı oluşturuldu.
 
 ## Bitişe kalan işler
 - AdMob'lu reklam kodunun test edilip birleştirilmesi.
@@ -19,8 +19,7 @@ Bu dosya yalnız Play Console hazırlığını anlatır. Oyun kodunun durumu oyu
 - İmzalı ilk paket, dahili test, ürünler, kapalı test, üretim başvurusu.
 
 ## Zeynep'ten beklenen karar veya iş
-- BigQuery bağlantısının teyidi (F4).
-- Uygulama kaydının ve paket adının teyidi, ödeme profili.
+- Ödeme profili (P5).
 - Geliştirici hesabının açılış tarihi.
 - Sınırsız can ve kumbara ürünlerinin önerilen fiyatlarına onay.
 
