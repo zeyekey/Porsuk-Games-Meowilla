@@ -1,6 +1,6 @@
 # Durum: Play Console hazırlığı
 
-**Tarih ve saat:** 26.12.2026 20:00 (Türkiye saati)
+**Tarih ve saat:** 26.12.2026 20:15 (Türkiye saati)
 
 Bu dosya yalnız Play Console hazırlığını anlatır. Oyun kodunun durumu oyun deposunda.
 
@@ -11,7 +11,7 @@ Bu dosya yalnız Play Console hazırlığını anlatır. Oyun kodunun durumu oyu
 - Yayındaki gizlilik politikası AdMob'a göre güncellendi.
 
 ## Şu anki aşama
-- Yanıtlar, mağaza metinleri ve İngilizce görseller hazır. Mağaza ayarları ve mağaza girişi Console'a kaydedildi, formların çoğu dolu. Uygulama kaydı ve paket adı teyit bekliyor.
+- Yanıtlar, mağaza metinleri ve İngilizce görseller hazır. Mağaza ayarları ve mağaza girişi Console'a kaydedildi, uygulama içeriğindeki 11 beyan tamamlandı, yükleme anahtarı oluşturuldu. Uygulama kaydı ve paket adı teyit bekliyor.
 
 ## Bitişe kalan işler
 - AdMob'lu reklam kodunun test edilip birleştirilmesi.
@@ -20,9 +20,8 @@ Bu dosya yalnız Play Console hazırlığını anlatır. Oyun kodunun durumu oyu
 
 ## Zeynep'ten beklenen karar veya iş
 - BigQuery bağlantısının teyidi (F4).
-- Uygulama kaydının ve paket adının teyidi, formlarda küçük düzeltmeler, ödeme profili.
+- Uygulama kaydının ve paket adının teyidi, ödeme profili.
 - Geliştirici hesabının açılış tarihi.
-- Yükleme anahtarının oluşturulması.
 - Sınırsız can ve kumbara ürünlerinin önerilen fiyatlarına onay.
 
 ## Takıldığın yer
