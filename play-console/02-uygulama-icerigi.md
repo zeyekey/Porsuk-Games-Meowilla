@@ -19,7 +19,7 @@ Console'da: İzleme ve iyileştirme → Politika ve programlar → Uygulama içe
 
 Çizimler sevimli olduğu için Google mağaza sayfasını "çocuklara çekici" bulabilir. O zaman ya görseller değişir ya da 13 yaş altı hedef seçilip Aile Politikası'na uyulur. [Google](https://support.google.com/googleplay/android-developer/answer/9867159?hl=en)
 
-İkinci yol bu oyunda kapalı: AppLovin, SDK'sının çocuk sayılan kullanıcılarda çalıştırılmasını yasaklıyor. [AppLovin](https://support.applovin.com/en/max/android/overview/privacy) Bu yüzden mağaza metninde ve görsellerde "çocuklar", "okul öncesi" gibi ifadeler veya çocuk karakterleri kullanma.
+İkinci yol hazırlanmadı: Aile Politikası çocuklara gösterilen reklam ve toplanan veriye ek kurallar getiriyor, oyun buna göre yapılmadı. [AdMob](https://support.google.com/admob/answer/6223431?hl=en) Bu yüzden mağaza metninde ve görsellerde "çocuklar", "okul öncesi" gibi ifadeler veya çocuk karakterleri kullanma.
 
 ## İçerik derecelendirme anketi (IARC)
 

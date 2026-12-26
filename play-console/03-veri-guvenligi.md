@@ -18,16 +18,16 @@ Oyunun reklam, satın alma, Firebase ve **isteğe bağlı Google/Apple girişi**
 
 | Veri türü | Toplanıyor | Paylaşılıyor | Zorunlu mu | Amaçlar | Kaynağı |
 | --- | --- | --- | --- | --- | --- |
-| Konum → Yaklaşık konum | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | IP adresi: AppLovin, Unity IAP, Firebase |
+| Konum → Yaklaşık konum | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | IP adresi: AdMob, Unity IAP, Firebase |
 | Kişisel bilgiler → Ad | Evet | Hayır | **İsteğe bağlı** | Uygulama işlevselliği, Hesap yönetimi | Google/Apple girişi |
 | Kişisel bilgiler → E-posta adresi | Evet | Hayır | **İsteğe bağlı** | Uygulama işlevselliği, Hesap yönetimi | Google/Apple girişi |
 | Kişisel bilgiler → Diğer bilgiler | Evet | Hayır | **İsteğe bağlı** | Hesap yönetimi | Google profil resminin adresi (Firebase Auth saklar) |
 | Kişisel bilgiler → Kullanıcı kimlikleri | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz, Hesap yönetimi | Unity IAP, giriş kimliği |
 | Finansal bilgiler → İşlem geçmişi | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP; satın alma adımları ve harcama aralığı, izinle (Firebase) |
-| Uygulama etkinliği → Uygulama işlemleri | Evet | Evet | Zorunlu | Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | Reklam etkileşimi (AppLovin); ekran gezintisi, reklam ağı ve reklam geliri, izinle (Firebase) |
+| Uygulama etkinliği → Uygulama işlemleri | Evet | Evet | Zorunlu | Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | Reklam ve uygulama etkileşimi (AdMob); ekran gezintisi, reklam ağı ve reklam geliri, izinle (Firebase) |
 | Uygulama etkinliği → Diğer işlemler | Evet | Hayır | **İsteğe bağlı** | Uygulama işlevselliği, Analiz | Bulut kaydı (girişle); bölüm sonuçları ve hareketleri, kurulumdan beri geçen gün, izinle (Firebase) |
 | Uygulama bilgileri → Kilitlenme günlükleri | Evet | Hayır | Zorunlu | Analiz | Unity IAP (her zaman), Crashlytics (izinle) |
-| Uygulama bilgileri → Teşhisler | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama | Unity IAP, Firebase, AppLovin |
+| Uygulama bilgileri → Teşhisler | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama | Unity IAP, Firebase, AdMob |
 | Uygulama bilgileri → Uygulama performansıyla ilgili diğer veriler | Evet | Hayır | Zorunlu | Uygulama işlevselliği, Analiz | Unity IAP |
 | Cihaz veya diğer kimlikler | Evet | Evet | Zorunlu | Uygulama işlevselliği, Analiz, Reklam veya pazarlama, Sahtekarlığı önleme, güvenlik ve kanunlara uygunluk | Reklam kimliği ve kurulum kimlikleri (hepsi) |
 
@@ -52,7 +52,7 @@ Yayından önce bir test cihazının koduyla bu adımları bir kez dene.
 
 - Unity satırları [Unity IAP 5.4 ve sonrası için Play beyanından](https://docs.unity.com/en-us/iap/privacy-and-consent/google-play-data-safety). Oyun 5.4.4 kullanıyor.
 - Firebase satırları [Firebase](https://firebase.google.com/docs/android/play-data-disclosure) ve [Analytics](https://support.google.com/analytics/answer/11582702?hl=en) açıklamalarından ve oyunun olay listesinden.
-- **AppLovin satırları çıkarım.** AppLovin'in Play formu için hazır bir tablosunu bulamadım; [gizlilik politikasındaki](https://legal.applovin.com/privacy/) veri listesini Play'in türlerine eşledim. Formu göndermeden önce AppLovin panelinden veya desteğinden teyit et.
+- AdMob satırları [Google'ın AdMob SDK'sı için Play beyanından](https://developers.google.com/admob/android/privacy/play-data-disclosure). Reklam yalnız AdMob'dan gelir; başka reklam ağı eklenirse form yeniden doldurulur.
 - Tanımlar: [Google Veri güvenliği](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en)
 
 ## Politikayla birlikte tutması gereken ayarlar

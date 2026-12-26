@@ -12,7 +12,7 @@ Kaynaklar 22 Aralık 2026'da okundu. Console ekranlarının yeri değişmiş ola
 
 1. [Meowilla deposundaki](https://github.com/zeyekey/Meowilla) sayfalarda e-posta, yasal ad ve adresi doldur.
 2. O depoda GitHub Pages'i aç.
-3. Açılan politika adresini üç yere gir: Play Console, AppLovin/AdMob rıza formu ve oyundaki `SdkSettings` (`privacyPolicyUrl`). Veri talebi sayfasını da `dataExportRequestUrl` ve `dataErasureRequestUrl` alanlarına gir.
+3. Açılan politika adresini üç yere gir: Play Console, AdMob rıza formu ve oyundaki `SdkSettings` (`privacyPolicyUrl`). Veri talebi sayfasını da `dataExportRequestUrl` ve `dataErasureRequestUrl` alanlarına gir.
 
 Play, politikanın herkese açık, giriş istemeyen, ülkeye göre kapatılmayan bir web sayfası olmasını ister; PDF kabul etmez. Bağlantı oyunun içinde de bulunmalı. [Google](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en)
 
