@@ -1,6 +1,6 @@
 # Durum: Play Console hazırlığı
 
-**Tarih ve saat:** 27.12.2026 15:35 (Türkiye saati)
+**Tarih ve saat:** 29.12.2026 14:55 (Türkiye saati)
 
 Bu dosya yalnız Play Console hazırlığını anlatır. Oyun kodunun durumu oyun deposunda.
 
@@ -21,7 +21,7 @@ Bu dosya yalnız Play Console hazırlığını anlatır. Oyun kodunun durumu oyu
 
 ## Zeynep'ten beklenen karar veya iş
 - Ödeme profili (P5), ertelendi. Ürünler girilmeden önce gerekiyor.
-- Kapalı test için en az 4 testçi daha (8 kişi eklendi).
+- Kapalı testte 15 kişi var. Kaçının davet bağlantısından katıldığı bilinmiyor, en az 12 kişi katılmış olmalı.
 - Geliştirici hesabının açılış tarihi.
 
 ## Takıldığın yer
