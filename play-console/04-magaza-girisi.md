@@ -29,7 +29,7 @@ HOW TO PLAY
 • Fill every box to finish the level.
 
 A DIFFERENT LAYOUT EVERY LEVEL
-You start with simple matches. Later you meet narrow paths, tangled yarn and locked boxes that need a key. On some levels the clock starts with your first move. On others you can think for as long as you like.
+You start with simple matches. Later you meet narrow paths and locked boxes that need a key. The first levels have no timer, so you can learn at your own pace. After that the clock waits for your first move, so you can study the board first.
 
 WHEN YOU GET STUCK
 The broom, brush and yarn help in tricky moments. You decide which one to use and when.
@@ -67,7 +67,7 @@ NASIL OYNANIR
 • Bütün kutuları doldur, bölümü bitir.
 
 HER BÖLÜMDE BAŞKA BİR DÜZEN
-Basit eşleşmelerle başlarsın. İlerledikçe dar geçitler, çözülmeyi bekleyen yumaklar ve anahtarını arayan kilitli kutular çıkar. Bazı bölümlerde süre ilk hamlenle başlar, bazılarında istediğin kadar düşünebilirsin.
+Basit eşleşmelerle başlarsın. İlerledikçe dar geçitler ve anahtarını arayan kilitli kutular çıkar. İlk bölümlerde süre yoktur, oyunu rahatça öğrenirsin. Sonrasında süre ilk hamlenle başlar, tahtayı önceden inceleyebilirsin.
 
 TAKILDIĞINDA
 Süpürge, fırça ve yumak zor anlarda yardım eder. Hangisini ne zaman kullanacağına sen karar verirsin.
@@ -105,7 +105,7 @@ CÓMO SE JUEGA
 • Llena todas las cajas para terminar el nivel.
 
 UN TABLERO DISTINTO EN CADA NIVEL
-Empiezas con combinaciones sencillas. Después llegan los pasillos estrechos, la lana enredada y las cajas cerradas que necesitan una llave. En algunos niveles el reloj arranca con tu primer movimiento. En otros puedes pensar todo lo que quieras.
+Empiezas con combinaciones sencillas. Después llegan los pasillos estrechos y las cajas cerradas que necesitan una llave. Los primeros niveles no tienen tiempo límite, así aprendes a tu ritmo. Luego el reloj espera a tu primer movimiento, así que puedes estudiar el tablero antes.
 
 CUANDO TE ATASCAS
 La escoba, el pincel y el ovillo ayudan en los momentos difíciles. Tú decides cuál usar y cuándo.
@@ -143,7 +143,7 @@ COMO JOGAR
 • Encha todas as caixas para concluir a fase.
 
 UM TABULEIRO DIFERENTE EM CADA FASE
-Você começa com combinações simples. Depois surgem passagens estreitas, lã embaraçada e caixas trancadas que precisam de uma chave. Em algumas fases o relógio começa na sua primeira jogada. Em outras você pode pensar à vontade.
+Você começa com combinações simples. Depois surgem passagens estreitas e caixas trancadas que precisam de uma chave. As primeiras fases não têm limite de tempo, para você aprender no seu ritmo. Depois, o relógio só começa na sua primeira jogada, então dá para estudar o tabuleiro antes.
 
 QUANDO VOCÊ TRAVAR
 A vassoura, o pincel e o novelo ajudam nos momentos difíceis. Você decide qual usar e quando.
@@ -181,7 +181,7 @@ SO WIRD GESPIELT
 • Fülle alle Kisten, um das Level zu schaffen.
 
 JEDES LEVEL IST ANDERS AUFGEBAUT
-Du beginnst mit einfachen Kombinationen. Später kommen enge Wege, verhedderte Wolle und verschlossene Kisten dazu, die einen Schlüssel brauchen. In manchen Leveln startet die Uhr mit deinem ersten Zug. In anderen kannst du in Ruhe überlegen.
+Du beginnst mit einfachen Kombinationen. Später kommen enge Wege und verschlossene Kisten dazu, die einen Schlüssel brauchen. Die ersten Level haben kein Zeitlimit, so lernst du in Ruhe. Danach startet die Uhr erst mit deinem ersten Zug, du kannst dir das Spielfeld also vorher ansehen.
 
 WENN DU FESTSTECKST
 Besen, Pinsel und Wollknäuel helfen in kniffligen Momenten. Du entscheidest, was du wann einsetzt.
